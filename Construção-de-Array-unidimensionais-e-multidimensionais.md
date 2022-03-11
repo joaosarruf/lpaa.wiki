@@ -26,11 +26,15 @@
                   # array 2 x 3 x 3
                    import numpy as np
 
-                   cubo = np.array([[[0,0,0],[1,1,1],[2,2,2]],[[4,4,4],[5,5,5],[6,6,6]]])
+                   cubo = np.array([[[2,3,4],[9,8,1],[5,7,3]],[[4,9,4],[6,5,5],[1,6,1]]])
 
                    print('Array Tridimensional:\n',cubo)
+                   print('\nO item que está na posição 1,2,0 é o :',cubo[1,2,0])
+                   print('\nO array cubo tem:',cubo.ndim,'dimensões')   
+                   print('\nO array tem tamanho:',cubo.shape)
+                   print('\nO array cubo tem um total de:',cubo.size,'elementos')           
 
-                                  Resposta:
+              Resposta:
                         Array Tridimensional:
                                              [[[2 3 4]
                                               [9 8 1]
@@ -38,7 +42,15 @@
 
                                              [[4 9 4]
                                               [6 5 5]
-                                              [1 6 1]]]
+                                              [1 6 1]]] 
+
+                      O Numero que está na posição 1,2,0 é o : 1
+
+                      O array cubo tem: 3 dimensões
+                      
+                      O array tem tamanho: (2, 3, 3)
+                   
+                      O array cubo tem um total de: 18 elementos
 
 ###  Criar e preencher arrays com valores específicos e aleatórios
 
