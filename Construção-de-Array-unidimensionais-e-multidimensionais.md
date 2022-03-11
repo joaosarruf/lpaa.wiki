@@ -19,5 +19,7 @@
                                              [2 4 6]
                                              [3 5 7]]
 
+###  Criar e preencher arrays com valores específicos e aleatórios
 
+   
                        
