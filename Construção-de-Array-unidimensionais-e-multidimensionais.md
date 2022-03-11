@@ -19,6 +19,25 @@
                                              [2 4 6]
                                              [3 5 7]]
 
+
+### Criando uma lista array e printando os números ( tridimensional  )
+      
+          Código: 
+                  # array 2 x 3 x 3
+                   import numpy as np
+
+                   númerosM = np.array([[[2,3,4],[9,8,1],[5,7,3]],[[4,9,4],[6,5,5],[1,6,1]]])
+
+
+                   print(númerosM)
+                                  Resposta: [[[2 3 4]
+                                              [9 8 1]
+                                              [5 7 3]]
+
+                                             [[4 9 4]
+                                              [6 5 5]
+                                              [1 6 1]]]
+
 ###  Criar e preencher arrays com valores específicos e aleatórios
 
    
