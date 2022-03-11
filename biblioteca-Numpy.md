@@ -76,6 +76,7 @@
                                       [ 9  7 20 12 12]
                                       [21 15 14 28 26]]
 ### Operações envolvendo Arrays Numpy
-
-
+               
+               
+   
     
