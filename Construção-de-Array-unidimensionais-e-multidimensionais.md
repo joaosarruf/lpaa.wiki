@@ -14,7 +14,7 @@
                númerosM = np.array([[1,3,5],[2,4,6],[3,5,7]],)             númerosM = np.array([[1,3,5],[2,4,6],[3,5,7]],)
 
                                                                              
-                print(númerosM)                                             print(númerosM[1,2)
+                print(númerosM)                                             print(númerosM[1,2])
                                   Resposta: [[1 3 5]                                                 Resposta: 6 
                                              [2 4 6]
                                              [3 5 7]]
