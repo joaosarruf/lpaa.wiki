@@ -26,11 +26,13 @@
                   # array 2 x 3 x 3
                    import numpy as np
 
-                   númerosM = np.array([[[2,3,4],[9,8,1],[5,7,3]],[[4,9,4],[6,5,5],[1,6,1]]])
+                   cubo = np.array([[[0,0,0],[1,1,1],[2,2,2]],[[4,4,4],[5,5,5],[6,6,6]]])
 
+                   print('Array Tridimensional:\n',cubo)
 
-                   print(númerosM)
-                                  Resposta: [[[2 3 4]
+                                  Resposta:
+                        Array Tridimensional:
+                                             [[[2 3 4]
                                               [9 8 1]
                                               [5 7 3]]
 
