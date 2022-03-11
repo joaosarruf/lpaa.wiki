@@ -83,11 +83,11 @@
                              import numpy as np
                                      a = np.random.randint(1,100,size=(4,5))
                                      b = np.random.randint(1,100,size=(4,5))
-                                     print('\033[4;97;40mO array a ficou:\033[m\n',a)
-                                     print('\n\033[4;97;40mO array b ficou:\033[m\n',b)
-                                     print('\n\033[4;97;40mA som de a+b é igual á:\033[m\n',a+b)  
+                                     print('\033[4;97;40mO array a ficou:\033[m\n',a) #No console isso fica colorido(fonte White, Fundo Preto)
+                                     print('\n\033[4;97;40mO array b ficou:\033[m\n',b) 
+                                     print('\n\033[4;97;40mA soma de a+b é igual á:\033[m\n',a+b)
                                                Resposta:
-                                                         O array a ficou:
+                                                         O array a ficou:               
                                                           [[39 23 88 47 59]
                                                           [14 92 63 69 77]
                                                           [91 88 32 11 23]
@@ -99,9 +99,39 @@
                                                           [96 33 68  9 71]
                                                           [18 89 98 25 67]]
 
-                                                         A som de a+b é igual á:
+                                                         A soma de a+b é igual á:
                                                           [[ 80  30 125  61  92]
                                                           [ 78 184  73  82 122]
                                                           [187 121 100  20  94]
                                                           [ 19 156 191  72 126]]
-    
+                   # Multiplicação de Matrizes: 
+
+                              import numpy as np
+                                  a = np.random.randint(1,100,size=(4,5))
+                                  b = np.random.randint(1,100,size=(5,4))
+                                  print('\033[4;97;40mO array a ficou:\033[m\n',a)
+                                  print('\n\033[4;97;40mO array b ficou:\033[m\n',b) 
+                                  print('\n\033[4;97;40mA multiplicação das matriz a x b é igual á:\033[m\n',a.dot(b))
+
+                                            Resposta:
+                                                     O array a ficou:
+                                                     [[25 54 13 27 92]
+                                                      [24 23 27 60 37]
+                                                      [49 56 91 12 98]
+                                                      [43 80 36 54 44]]
+                                                     
+                                                    O array b ficou:
+                                                     [[74  6 66 88]
+                                                     [25 89 85 82]
+                                                     [12 80 11 43]
+                                                     [47 54 80 44]
+                                                     [ 1 26 84 23]]
+
+                                                    A multiplicação das matriz a x b é igual á:
+                                                     [[ 4717  9846 16271 10491]
+                                                     [ 5532  8553 11744  8650]
+                                                     [ 6780 15754 18187 15599]
+                                                     [ 8196 14318 18050 15280]]
+                                                    
+      
+                     
