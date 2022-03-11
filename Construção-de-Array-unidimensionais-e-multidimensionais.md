@@ -52,7 +52,7 @@
                    
                       O array cubo tem um total de: 18 elementos
 
-###  Criar e preencher arrays com valores específicos e aleatórios
+###  Criar e preencher arrays com valores aleatórios
                        
                 Codigo:
                           import numpy as np
@@ -62,5 +62,16 @@
                         Resposta:
                   [0.27145332 0.25279088 0.24676101 0.12255998 0.61735364 0.19701027
                    0.7649648  0.23197641 0.61356062 0.00842124]
-   
+        
+
+                     # Array bidimensional 4x5 com numeros inteiros aleatorios entre 1 e 30:
+
+                                  import numpy as np
+
+                                  b = np.random.randint(1,31,size=(4,5))
+                                  print(b)
+
+                                     [[18  7 21 28 19]
+                                      [20  4  3 30 30]
+                                      [21 15 14 28 26]]
                        
