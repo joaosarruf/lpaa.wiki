@@ -53,6 +53,14 @@
                       O array cubo tem um total de: 18 elementos
 
 ###  Criar e preencher arrays com valores específicos e aleatórios
-
+                       
+                Codigo:
+                          import numpy as np
+                     # Array de 10 elementos entre 0 e 1:
+                a = np.random.rand(10)
+                print(a)
+                        Resposta:
+                  [0.27145332 0.25279088 0.24676101 0.12255998 0.61735364 0.19701027
+                   0.7649648  0.23197641 0.61356062 0.00842124]
    
                        
