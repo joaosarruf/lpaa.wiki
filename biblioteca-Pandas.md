@@ -47,6 +47,8 @@
                       print('\n',notasDeAlunosA.describe(),'\n')
 
                       # situacao hipotetica aonde cada aluno recebeu 2 pontas na nota. Nesse caso seria impressa a nota antiga e a nova
+
+                     print('Tabela das notas antes e depois do acrescimo dos 2 pontos:\n')
                       for item in notasDeAlunosA:
     
                           print(item,'--> ', item + 2)
@@ -65,6 +67,8 @@
                                  75%       8.645000
                                  max       9.990000
                                  dtype: float64 
+
+                                 Tabela das notas antes e depois do acrescimo dos 2 pontos:
 
                                  5.07 -->  7.07
                                  7.8 -->  9.8
