@@ -28,3 +28,59 @@
                         Name: Lista de Compras, dtype: object
                         O item na posicao 2 da sua lista é o: Macarrao
                         A sua Lista de Compras tem 4 itens
+
+### Criando uma lista Series de nota de alunos
+     
+           Código: 
+                      import pandas as pd
+
+                      notasDeAlunosA = pd.Series([5.07,7.8,3.2,8.9,6.009,8.95,7.75,1.09,9.89,9.99,1.12,4.5,4.78,7.88])
+
+
+                      #Calcular media dos valores da lista
+                      print('A media da sala foi:',notasDeAlunosA.mean())
+      
+                      #Imprimir o numero mais alto da lista(neste caso a maior nota)      
+                      print('A maior nota da sala foi:',notasDeAlunosA.max())
+
+                      #Imprimir todos os dados de uma unica vez:
+                      print('\n',notasDeAlunosA.describe(),'\n')
+
+                      # situacao hipotetica aonde cada aluno recebeu 2 pontas na nota. Nesse caso seria impressa a nota antiga e a nova
+                      for item in notasDeAlunosA:
+    
+                          print(item,'--> ', item + 2)
+
+
+                       Resposta: 
+                                 A media da sala foi: 6.209214285714286
+                                 A maior nota da sala foi: 9.99
+
+                                  count    14.000000
+                                 mean      6.209214
+                                 std       3.009660
+                                 min       1.090000
+                                 25%       4.570000
+                                 50%       6.879500
+                                 75%       8.645000
+                                 max       9.990000
+                                 dtype: float64 
+
+                                 5.07 -->  7.07
+                                 7.8 -->  9.8
+                                 3.2 -->  5.2
+                                 8.9 -->  10.9
+                                 6.009 -->  8.009
+                                 8.95 -->  10.95
+                                 7.75 -->  9.75
+                                 1.09 -->  3.09
+                                 9.89 -->  11.89
+                                 9.99 -->  11.99
+                                 1.12 -->  3.12
+                                 4.5 -->  6.5
+                                 4.78 -->  6.78
+                                 7.88 -->  9.879999999999999
+
+
+
+ 
