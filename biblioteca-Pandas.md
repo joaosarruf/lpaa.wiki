@@ -85,6 +85,38 @@
                                  4.78 -->  6.78
                                  7.88 -->  9.88
 
+### Criando uma lista DataFrame 
+
+           Codigo:
+                      # Lista com as paises ganhadores da copa do mundo 
+                          # A lista informa o pais ganhador e  o ano de vitoria
+    
+                      import pandas as pd
+
+                      worldcup_data ={ 
+                          'Seleçao': ['Uruguai', 'Itália', 'Itália', 'Alemanha', 'Brasil', 'Brasil', 
+                                      'Inglaterra','Brasil','Alemanha', 'Argentina', 'Itália', 'Argentina','Alemanha','Brasil', 'França','Brasil',                                                                                                                                                                                                       
+                                     'Itália', 'Espanha','Alemanha','França',],
+                                     'Ano':[1930,1934,1938,1954,1958,1962,1966,1970,1974,1978,1982, 1986,1990,1994,1998,2002,2006,2010,2014,2018]
+                                     }
+
+                      indice = ['*','*','*','*','*','*','*','*','*','*','*','*','*','*','*','*','*','*','*','*'] 
+                      # Nao consegui fazer uma maneira que ele  preenchesse sozinho todo o indice com o mesmo digito
+
+    
+                      wc = pd.DataFrame(worldcup_data, index = indice)
+
+                      #print('\nLista das Nações Campeãs e os anos de vitoria\n')
+                      #print(wc)
+    
+    
+                      groups_wc = wc.groupby('Seleçao')   
+ 
+                      for seleçao, group in groups_wc:
+                           print('----{}----'.format(seleçao))
+                           print(group)
+                           print('')
+                                 
 
 
  
