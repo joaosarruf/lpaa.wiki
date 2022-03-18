@@ -38,34 +38,34 @@
 
 
                       #Calcular media dos valores da lista
-                      print('A media da sala foi:',notasDeAlunosA.mean())
+                      print('\nA media da sala foi:',round(notasDeAlunosA.mean(),2))
       
                       #Imprimir o numero mais alto da lista(neste caso a maior nota)      
-                      print('A maior nota da sala foi:',notasDeAlunosA.max())
+                      print('A maior nota da sala foi:',round(notasDeAlunosA.max(),2))
 
                       #Imprimir todos os dados de uma unica vez:
-                      print('\n',notasDeAlunosA.describe(),'\n')
+                      print('\n',round(notasDeAlunosA.describe(),3),'\n')
 
                       # situacao hipotetica aonde cada aluno recebeu 2 pontas na nota. Nesse caso seria impressa a nota antiga e a nova
-
-                     print('Tabela das notas antes e depois do acrescimo dos 2 pontos:\n')
+                      print('Tabela das notas antes e depois do acrescimo dos 2 pontos:\n')
                       for item in notasDeAlunosA:
     
-                          print(item,'--> ', item + 2)
+                          print(item,'--> ',round(item + 2,2))
 
 
                        Resposta: 
-                                 A media da sala foi: 6.209214285714286
+                                 
+                                 A media da sala foi: 6.21
                                  A maior nota da sala foi: 9.99
 
-                                  count    14.000000
-                                 mean      6.209214
-                                 std       3.009660
-                                 min       1.090000
-                                 25%       4.570000
-                                 50%       6.879500
-                                 75%       8.645000
-                                 max       9.990000
+                                  count    14.000
+                                 mean      6.209
+                                 std       3.010
+                                 min       1.090
+                                 25%       4.570
+                                 50%       6.880
+                                 75%       8.645
+                                 max       9.990
                                  dtype: float64 
 
                                  Tabela das notas antes e depois do acrescimo dos 2 pontos:
@@ -74,7 +74,7 @@
                                  7.8 -->  9.8
                                  3.2 -->  5.2
                                  8.9 -->  10.9
-                                 6.009 -->  8.009
+                                 6.009 -->  8.01
                                  8.95 -->  10.95
                                  7.75 -->  9.75
                                  1.09 -->  3.09
@@ -83,7 +83,7 @@
                                  1.12 -->  3.12
                                  4.5 -->  6.5
                                  4.78 -->  6.78
-                                 7.88 -->  9.879999999999999
+                                 7.88 -->  9.88
 
 
 
